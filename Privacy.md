@@ -1,4 +1,3 @@
-# Burrito and Privacy
 This document outlines the permissions Burrito needs from Trello, why we ask for those permissions, and what we do with that data.
 
 When you use Trello to authorize Burrito to access your account information, Burrito will be able to:
