@@ -8,9 +8,7 @@ When you use Trello to authorize Burrito to access your account information, Bur
 
 Here's why we need the permissions described above:
 1. Burrito needs to be able to search your account to find any cards assigned to you.
-2. Burrito needs to be able to do things like mark a card as complete and add/remove a member from a card.
-3. Burrito needs to be able to attach your comments to cards.
-4. Burrito uses the "email address" permission level to view and manage your notifications.
+2. Burrito uses the "email address" permission level to view and manage your notifications (upcoming feature).
 
 #### Why do you need my email address?
 Burrito relies only on Trello's API to create its functionality. Burrito does not and will not store or share any of your data, including your email address. The ability to read your email address is covered under the same scope of permissions that lets Burrito read and manage your Trello notifications.
